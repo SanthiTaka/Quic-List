@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>QuickList</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <img src="/assets/logo.svg" alt="Logo-QuickList" />
+    </header>
+    <main>
+      <section class="container">
+        <a href="#">←Voltar</a>
+
+        <h1>Compras da Semana</h1>
+
+        <form action="" class="add-item-list">
+          <input type="text" placeholder="Adicione um novo item" />
+          <button type="submit">Adicionar item</button>
+        </form>
+
+        <ul class="item-list">
+          <li class="item">
+            <label for="">
+              <input type="checkbox" />
+              <span>Pão de Forma</span>
+            </label>
+            <button class="delete">
+              <img src="/assets/icones/icon delete.svg" alt="Icone-Lixeira" />
+            </button>
+          </li>
+
+          <li class="item">
+            <label for="">
+              <input type="checkbox" />
+              <span>Café Preto</span>
+            </label>
+            <button class="delete">
+              <img src="/assets/icones/icon delete.svg" alt="" />
+            </button>
+          </li>
+
+          <li class="item">
+            <label for="">
+              <input type="checkbox" />
+              <span>Suco de Laranja</span>
+            </label>
+            <button class="delete">
+              <img src="/assets/icones/icon delete.svg" alt="" />
+            </button>
+          </li>
+
+          <li class="item">
+            <label for="">
+              <input type="checkbox" />
+              <span>Bolacha</span>
+            </label>
+            <button class="delete">
+              <img src="/assets/icones/icon delete.svg" alt="" />
+            </button>
+          </li>
+        </ul>
+
+        <div class="alert hidden">
+          <div class="alert-content">
+            <span class="icon">!</span>
+            <p>O item foi removido da lista</p>
+          </div>
+
+          <button class="close">✕</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
